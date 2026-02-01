@@ -1,0 +1,64 @@
+{
+  "title": "File Explorer",
+  "description": "",
+
+  "signin": "Sign in",
+  "signout": "Sign out",
+  "signup": "Sign up",
+  "forgot-password": "Forgot password?",
+  "password-login": "Sign in with password",
+  "reset-password": "Reset password",
+  "no-account": "No account?",
+  "enter-token": "Sign in with one-time password",
+
+  "email": "Email",
+  "password": "Password",
+  "token": "One-time password",
+
+  "email-placeholder": "Email",
+  "password-placeholder": "Password",
+  "token-placeholder": "One-time password",
+
+  "send-email": "Send email",
+
+  "upload": {
+    "checkbox": "Enable Folder Upload:",
+    "drop": "Click or drop files here to upload",
+    "reset": "Remove all",
+    "select": "Select files",
+    "upload": "Upload",
+    "files": "Files",
+    "pending": "Upload is pending",
+    "loading": "Uploading...",
+    "success": "Upload successful",
+    "error": "Upload failed"
+  },
+
+  "files": {
+    "name": "Filename",
+    "modified": "Last modified",
+    "size": "size"
+  },
+
+  "pages": {
+    "dashboard": "Dashboard",
+    "about": "About us",
+    "contact": "Contact",
+    "terms": "Terms",
+    "account": "My account"
+  },
+
+  "next": "Next",
+  "previous": "Previous",
+  "done": "Finish",
+
+  "email-required": "Email is required",
+  "password-required": "Password is required",
+  "token-required": "One-time password is required",
+
+  "signin-confirmation": "Sign-in successful!",
+  "signout-confirmation": "You have signed out!",
+  "email-confirmation": "Email has been sent",
+
+  "feedback-error": "Something went wrong. Please try again."
+}

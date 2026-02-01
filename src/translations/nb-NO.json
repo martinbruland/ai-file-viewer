@@ -1,0 +1,64 @@
+{
+  "title": "Filutforsker",
+  "description": "",
+
+  "signin": "Logg inn",
+  "signout": "Logg ut",
+  "signup": "Registrer deg",
+  "forgot-password": "Glemt passord?",
+  "password-login": "Logg inn med password",
+  "reset-password": "Tilbakestill passord",
+  "no-account": "Ingen konto?",
+  "enter-token": "Logg inn med engangspassord",
+
+  "email": "E-post",
+  "password": "Passord",
+  "token": "Engangspassord",
+
+  "email-placeholder": "E-post",
+  "password-placeholder": "Passord",
+  "token-placeholder": "Engangspassord",
+
+  "send-email": "Send e-post",
+
+  "upload": {
+    "checkbox": "Tillat mappeopplasting:",
+    "drop": "Klikk eller slipp filer her for å laste opp",
+    "reset": "Fjern alle",
+    "select": "Velg filer",
+    "upload": "Last opp",
+    "files": "Filer",
+    "pending": "Opplasting venter",
+    "loading": "Laster opp...",
+    "success": "Opplasting vellykket",
+    "error": "Opplasting feilet"
+  },
+
+  "files": {
+    "name": "Navn",
+    "modified": "Sist endret",
+    "size": "Størrelse"
+  },
+
+  "pages": {
+    "dashboard": "Dashbord",
+    "about": "Om oss",
+    "contact": "Kontakt",
+    "terms": "Vilkår",
+    "account": "Min konto"
+  },
+
+  "next": "Neste",
+  "previous": "Forrige",
+  "done": "Fullfør",
+
+  "email-required": "E-post er påkrevd",
+  "password-required": "Passord er påkrevd",
+  "token-required": "Engangspassord er påkrevd",
+
+  "signin-confirmation": "Innlogging vellykket!",
+  "signout-confirmation": "Du er logget ut!",
+  "email-confirmation": "E-post er sendt",
+
+  "feedback-error": "Noe gikk galt. Prøv igjen."
+}
